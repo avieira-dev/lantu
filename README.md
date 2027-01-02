@@ -14,9 +14,9 @@
 
 ## Table of Contents
 
-- [Overview]()
-- [Author]()
-- [License]()
+- [Overview](#overview)
+- [Author](#author)
+- [License](#license)
 
 ---
 
